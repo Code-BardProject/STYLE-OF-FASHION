@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Стиль Моды" />
+  <meta name="theme-color" content="#1A221D" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="./images/app-icon.png" />
+  <link rel="shortcut icon" href="./images/app-icon.png" type="image/x-icon">
+  <link rel="stylesheet" href="./css/styles.css" />
+  <title>Стиль Моды — Онлайн-магазин мебели</title>
+</head>
+<body>
+
+
+  <!-- Sticky Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" id="brand-home" href="#">
+        <div class="brand-crest" aria-label="Стиль Моды">
+          <img src="./images/app-icon.png" alt="Стиль Моды" />
+        </div> 
+        <div>
+          <div class="brand-name" data-i18n="brand_name">СТИЛЬ МОДЫ</div>
+          <div class="brand-sub" id="hdr-sub" data-i18n="hdr_sub">Мебельное ателье · Армения</div>
+        </div>
+      </a>
+
+      <div class="header-tools">
+        <div class="lang-group desktop-only-lang" role="group" aria-label="Выбор языка" data-i18n-aria="lang_group_aria">
+          <button class="lang-pill active" data-lang="ru" type="button">RU</button>
+          <button class="lang-pill" data-lang="hy" type="button">HY</button>
+          <button class="lang-pill" data-lang="en" type="button">EN</button>
+        </div>
+        <button class="icon-btn" id="theme-btn" type="button" title="Тема День / Ночь" aria-label="Переключить тему" data-i18n-title="theme_title" data-i18n-aria="theme_aria">🌙</button>
+
+        <!-- Burger Button (Mobile & Tablet <= 1024px) -->
+        <button
+          class="burger-btn"
+          id="mobile-menu-btn"
+          type="button"
+          aria-label="Открыть меню"
+          data-i18n-aria="menu_open_aria"
+          aria-controls="mobile-drawer"
+          aria-expanded="false"
+        >
+          <span class="burger-line"></span>
+          <span class="burger-line"></span>
+          <span class="burger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile & Tablet Backdrop -->
+  <div class="mobile-backdrop" id="mobile-backdrop" aria-hidden="true"></div>
+
+  <!-- Mobile & Tablet Drawer -->
+  <aside class="mobile-drawer" id="mobile-drawer" aria-label="Мобильное меню" data-i18n-aria="drawer_aria" aria-hidden="true">
+    <div class="mobile-drawer-head">
+      <div class="brand">
+        <div class="brand-crest">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D1AE78" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M9 11L6 6L3 3M6 6L8 3M5 5L2 6" />
+            <path d="M15 11L18 6L21 3M18 6L16 3M19 5L22 6" />
+            <path d="M8 12H16L13.5 19L12 21L10.5 19L8 12Z" />
+          </svg>
+        </div>
+        <div>
+          <div class="brand-name" style="font-size:16px;" data-i18n="brand_name">СТИЛЬ МОДЫ</div>
+          <div class="brand-sub" data-i18n="drawer_sub">Навигация</div>
+        </div>
+      </div>
+      <button class="icon-btn mobile-close-btn" id="mobile-close-btn" type="button" aria-label="Закрыть меню" data-i18n-aria="menu_close_aria">✕</button>
+    </div>
+
+    <div class="mobile-drawer-footer">
+      <div class="mobile-lang-row">
+        <span class="mobile-lang-label" data-i18n="lang_label">Язык</span>
+        <div class="lang-group">
+          <button class="lang-pill active" data-lang="ru" type="button">RU</button>
+          <button class="lang-pill" data-lang="hy" type="button">HY</button>
+          <button class="lang-pill" data-lang="en" type="button">EN</button>
+        </div>
+      </div>
+      <a class="btn gold full ripple-target" href="#Android" data-i18n="drawer_cta">Скачать приложение</a>
+    </div>
+  </aside>
+
+  <!-- Hero Slider Bar -->
+  <section id="slider-bar" class="slider-bar" aria-label="О магазине и скачивание приложений" data-i18n-aria="hero_aria">
+    <div class="download-text-wrapper reveal">
+      <div class="hero-eyebrow" data-i18n="hero_eyebrow">Мебельное ателье · Армения</div>
+      <h1 class="hero-about-title" data-i18n="hero_title">Авторская мебель для вашего уюта</h1>
+      <p class="hero-about-desc" data-i18n="hero_desc">
+        «Стиль Моды» создаёт надёжную и эстетичную мебель из отборного массива,
+        качественной европейской фурнитуры и износостойких тканей.
+        Продуманная эргономика, честная гарантия и бережная доставка прямо до вашей двери.
+      </p>
+    </div>
+
+    <div class="slider-container reveal">
+      <span class="download-effect" data-i18n="slider_download">Скачай</span>
+      <!-- <i class="slider-amp" aria-hidden="true">&</i> -->
+
+      <div class="slider-viewport">
+        <ul class="slider-list-animation" id="platformSlider">
+          <!-- Slide 1: Android -->
+          <li>
+            <a class="Android" href="#Android">
+              <div class="card platform-card">
+                <div class="icon-wrapper">
+                  <svg viewBox="0 0 512 512" width="100%" height="100%" aria-hidden="true">
+                    <path fill="#00D2FF" d="M48.5 34.8c-6.1 6.4-9.8 16.4-9.8 29.2v384c0 12.8 3.7 22.8 9.8 29.2l1.6 1.5L265.2 263.6v-15.2L50.1 33.3l-1.6 1.5z"/>
+                    <path fill="#00E676" d="M337.1 335.5l-71.9-71.9v-15.2l71.9-71.9 1.6.9 85.2 48.4c24.3 13.8 24.3 36.5 0 50.3l-85.2 48.4-1.6 1z"/>
+                    <path fill="#FF3A44" d="M338.7 334.5L265.2 261 48.5 477.7c8 8.5 21.3 9.5 36.1 1.1l254.1-144.3z"/>
+                    <path fill="#FFD600" d="M338.7 177.5L84.6 33.2C69.8 24.8 56.5 25.8 48.5 34.3L265.2 251l73.5-73.5z"/>
+                  </svg>
+                </div>
+                <div class="text-block">
+                  <div class="gp-title">Google Play</div>
+                  <div class="steelmod-badge badge-android" data-i18n="badge_android">Steel Mod APK</div>
+                </div>
+              </div>
+            </a>
+          </li>
+
+          <!-- Slide 2: App Store -->
+          <li>
+            <a class="AppStore" href="#AppStore">
+              <div class="card platform-card">
+                <div class="icon-wrapper">
+                  <svg viewBox="0 0 384 512" width="100%" height="100%" fill="currentColor" aria-hidden="true">
+                    <path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/>
+                  </svg>
+                </div>
+                <div class="text-block">
+                  <div class="store-title">App Store</div>
+                  <div class="steelmod-badge badge-ios" data-i18n="badge_ios">Steel Mod iOS</div>
+                </div>
+              </div>
+            </a>
+          </li>
+
+          <!-- Slide 3: Desktop / Windows -->
+          <li>
+            <a class="desktop" href="#desktop">
+              <div class="card platform-card">
+                <div class="icon-wrapper">
+                  <svg viewBox="0 0 512 512" width="100%" height="100%" aria-hidden="true">
+                    <defs>
+                      <linearGradient id="winGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#00a4ef"/>
+                        <stop offset="100%" stop-color="#0062cc"/>
+                      </linearGradient>
+                    </defs>
+                    <rect x="48" y="48" width="194" height="194" rx="20" fill="url(#winGrad)"/>
+                    <rect x="270" y="48" width="194" height="194" rx="20" fill="url(#winGrad)"/>
+                    <rect x="48" y="270" width="194" height="194" rx="20" fill="url(#winGrad)"/>
+                    <rect x="270" y="270" width="194" height="194" rx="20" fill="url(#winGrad)"/>
+                  </svg>
+                </div>
+                <div class="text-block">
+                  <div class="win-title">Windows</div>
+                  <div class="steelmod-badge badge-desktop" data-i18n="badge_desktop">Steel Mod</div>
+                </div>
+              </div>
+            </a>
+          </li>
+
+          <!-- Clone of Slide 1 for seamless cycle -->
+          <li aria-hidden="true">
+            <a class="Android" href="#Android" tabindex="-1">
+              <div class="card platform-card">
+                <div class="icon-wrapper">
+                  <svg viewBox="0 0 512 512" width="100%" height="100%">
+                    <path fill="#00D2FF" d="M48.5 34.8c-6.1 6.4-9.8 16.4-9.8 29.2v384c0 12.8 3.7 22.8 9.8 29.2l1.6 1.5L265.2 263.6v-15.2L50.1 33.3l-1.6 1.5z"/>
+                    <path fill="#00E676" d="M337.1 335.5l-71.9-71.9v-15.2l71.9-71.9 1.6.9 85.2 48.4c24.3 13.8 24.3 36.5 0 50.3l-85.2 48.4-1.6 1z"/>
+                    <path fill="#FF3A44" d="M338.7 334.5L265.2 261 48.5 477.7c8 8.5 21.3 9.5 36.1 1.1l254.1-144.3z"/>
+                    <path fill="#FFD600" d="M338.7 177.5L84.6 33.2C69.8 24.8 56.5 25.8 48.5 34.3L265.2 251l73.5-73.5z"/>
+                  </svg>
+                </div>
+                <div class="text-block">
+                  <div class="gp-title">Google Play</div>
+                  <div class="steelmod-badge badge-android" data-i18n="badge_android">Steel Mod APK</div>
+                </div>
+              </div>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 Download Containers -->
+  <main class="container">
+    <div class="section-heading reveal">
+      <h2 data-i18n="section_title">Выберите вашу платформу</h2>
+      <p data-i18n="section_subtitle">Установите официальное приложение «Стиль Моды» и следите за заказами без лишних усилий</p>
+    </div>
+
+    <article class="downloads-article" aria-label="Контейнеры для скачивания" data-i18n-aria="downloads_aria">
+      <section id="Android" class="download-box reveal" data-platform="android">
+        <div class="download-box-head">
+          <span class="pill-badge ok"><img class="card-logo" src="./images/google-play.svg" alt="" /><span class="pill-text">Android</span><img class="card-logo" src="./images/app-icon.png" alt="" /></span>
+          <div class="card-title">
+            <img class="card-logo" src="./images/google-play.svg" alt="Google Play" />
+            <h3 data-i18n="card_android_user_title">Google Play / APK User</h3>
+          </div>
+        </div>
+        <p data-i18n="card_android_user_desc">Мобильное приложение для смартфонов и планшетов на Android с быстрым каталогом и уведомлениями о заказах.</p>
+        <div class="download-meta" data-i18n="meta_android">Версия 11.62.0 · Android 9+</div>
+        <a target="_blank" rel="noopener noreferrer" class="btn full ripple-target" href="./app/download/стиль-мода.apk" download><span data-i18n="btn_apk">Скачать APK</span> <img class="card-logo" src="./images/app-icon.png" alt="" /></a>
+      </section>
+
+      <section id="AndroidAdmin" class="download-box reveal" data-platform="android-admin">
+        <div class="download-box-head">
+          <span class="pill-badge ok"><img class="card-logo" src="./images/google-play.svg" alt="" /><span class="pill-text">Android</span><img class="card-logo" src="./images/app-icon.png" alt="" /></span>
+          <div class="card-title">
+            <img class="card-logo" src="./images/google-play.svg" alt="Google Play" />
+            <h3 data-i18n="card_android_admin_title">Google Play / APK Admin</h3>
+          </div>
+        </div>
+        <p data-i18n="card_android_admin_desc">Панель администратора для смартфонов и планшетов: управление каталогом, заявками и статусами заказов в реальном времени.</p>
+        <div class="download-meta" data-i18n="meta_android">Версия 11.62.0 · Android 9+</div>
+        <a target="_blank" rel="noopener noreferrer" class="btn full ripple-target" href="./app/download/ADMIN-стиль-мода.apk" download><span data-i18n="btn_apk_admin">Скачать APK Admin</span> <img class="card-logo" src="./images/app-icon.png" alt="" /></a>
+      </section>
+
+      <section id="AppStore" class="download-box reveal" data-platform="ios">
+        <div class="download-box-head">
+          <span class="pill-badge"><img class="card-logo" src="./images/app-store.svg" alt="" /><span class="pill-text">iOS</span><img class="card-logo" src="./images/app-icon.png" alt="" /></span>
+          <div class="card-title">
+            <img class="card-logo" src="./images/app-store.svg" alt="App Store" />
+            <h3><span data-i18n="card_ios_title">App Store</span> <img class="card-logo" src="./images/app-icon.png" alt="" /></h3>
+          </div>
+        </div>
+        <p data-i18n="card_ios_desc">Версия для iPhone и iPad с плавным интерфейсом, сохранением избранного и мгновенным чатом с менеджером.</p>
+        <div class="download-meta" data-i18n="meta_ios">Версия 11.62.0 · iOS 15+</div>
+        <a target="_blank" rel="noopener noreferrer" class="btn full ripple-target" href="./app/download/стиль-мода.apk"><span data-i18n="btn_ios">Открыть в App Store</span> <img class="card-logo" src="./images/app-icon.png" alt="" /></a>
+      </section>
+
+      <section id="desktop" class="download-box reveal" data-platform="desktop">
+        <div class="download-box-head">
+          <span class="pill-badge sale"><img class="card-logo" src="./images/windows.svg" alt="" /><span class="pill-text">Desktop</span><img class="card-logo" src="./images/app-icon.png" alt="" /></span>
+          <div class="card-title">
+            <img class="card-logo" src="./images/windows.svg" alt="Windows" />
+            <h3 class="card_desktop_title" data-i18n="card_desktop_title">Windows</h3>
+          </div>
+        </div>
+        <p data-i18n="card_desktop_desc">Настольный клиент для удобного просмотра мебели, работы с заказами и админ-панелью на большом экране ПК.</p>
+        <div class="download-meta" data-i18n="meta_desktop">Версия 11.62.0 · Windows 10/11</div>
+        <a target="_blank" rel="noopener noreferrer" class="btn full ripple-target" href="./app/download/стиль-мода.apk" download><span data-i18n="btn_desktop">Скачать для Windows</span> <img class="card-logo" src="./images/app-icon.png" alt="" /></a>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer" id="site-footer">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <a class="footer-brand-name" href="">
+          <img src="./images/app-icon.png" alt="Стиль Моды" />
+          <div class="brand-name" data-i18n="brand_name">  СТИЛЬ МОДЫ
+            <div class="brand-sub" id="hdr-sub" data-i18n="hdr_sub">Мебельное ателье · Армения</div>
+          </div>
+          
+        </a>
+        <p>© <span id="footer-date"></span> · <span data-i18n="footer_store">Онлайн-магазин мебели</span></p>
+
+      </div>
+      <div class="footer-col">
+        <strong class="footer-title" data-i18n="footer_contacts">Контакты</strong>
+        <a id="ftr-phone" href="tel:+37499000000">+374 99 000-000</a>
+        <a id="ftr-email" href="mailto:care@stilmody.am">care@stilmody.am</a>
+      </div>
+      <div class="footer-col">
+        <strong class="footer-title" data-i18n="footer_manage">Управление</strong>
+        <p class="footer-meta" data-i18n="footer_meta">Версия 11.62.0 · Валюта ֏ (AMD)</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/slider.js" defer></script>
+  <script type="module" src="./js/Script.js"></script>
+</body>
+</html>
